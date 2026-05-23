@@ -1,0 +1,62 @@
+==============================================================
+  EXAMPLE INTERACTIONS - Multi-Capability AI Assistant
+==============================================================
+
+EXAMPLE 1: Calculator Tool
+You: What is 15% of 200?
+AI: 15% of 200 is 30.
+
+
+EXAMPLE 2: Web Search Tool
+You: Search for AI trends
+AI: Some of the latest AI trends include advanced reasoning 
+capabilities and multimodal models that process text, images, 
+and audio simultaneously.
+
+
+EXAMPLE 3: Data Analyzer Tool
+You: Analyze these numbers: 10, 20, 30, 40, 50 - average
+AI: The average of the numbers 10, 20, 30, 40, and 50 is 30.
+
+
+EXAMPLE 4: File Reader Tool
+You: Read sample.txt
+AI: I've read sample.txt. It contains content about artificial
+intelligence evolution. The document has 60 words, 8 lines, 
+and 446 characters.
+
+
+EXAMPLE 5: Email Writer Capability
+You: Write an email to my manager about taking leave
+AI: Subject: Request for Leave
+
+Dear [Manager],
+I am writing to formally request leave for [dates]...
+Best regards,
+[Your Name]
+
+
+EXAMPLE 6: Summarizer Capability
+You: summarize: AI is transforming industries worldwide.
+AI: AI is revolutionizing industries by automating tasks 
+and providing new insights.
+
+Original: 33 words
+Summary: 12 words
+Reduction: 63%
+
+
+EXAMPLE 7: Chat with Memory
+You: My name is Umar
+AI: Nice to meet you, Umar!
+
+You: What is my name?
+AI: Your name is Umar.
+
+You: Which country do I live in?
+AI: You live in Pakistan.
+
+
+EXAMPLE 8: Exit Command
+You: quit
+AI: Goodbye!
